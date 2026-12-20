@@ -66,3 +66,9 @@ sdd/
 
 # Auto-generated, machine-specific skill registry (regenerate with `gentle-ai skill-registry refresh`)
 .atl/
+
+# Engram memory (never commit to public repo)
+.engram/
+
+# Engram memory export chunks (never commit to public repo)
+enggram-export/
